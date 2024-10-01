@@ -1,3 +1,3 @@
-#master
-##receiptScreen
+# master
+## receiptScreen
 
