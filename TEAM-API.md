@@ -10,5 +10,7 @@ calculateCurrency | int score, double hitrate | int | 점수와 명중률을 바
 ## FileManager
 메서드명 | 파라미터 | 반환값 | 설명 | 외부 메서드
 -- | -- | -- | -- | --
-loadCurrency | - | int | 파일에서 화폐를 읽어와 반환한다. |  
-saveCurrency | int amount | - | amount의 양으로 화폐파일에 저장한다. |
+loadCurrency | - | int | 'currency' 파일에서 화폐를 읽어와 반환한다. |
+saveCurrency | int currency | - | currency의 양으로 'currency' 파일에 저장한다. |
+loadGem      | - | int | 'currency' 파일에서 gem의 양을 읽어와 반환한다. |
+saveGem      | int gem    | - | gem의 양으로 'currency' 파일에 gem을 저장한다. |
