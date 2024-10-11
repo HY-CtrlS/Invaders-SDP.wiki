@@ -1,10 +1,6 @@
 # Commit Message
 
-제목 :
-
-Author : {이름}
-
-Date : 0000.00.00
+제목 : 
 
 Update : {내용}
 
